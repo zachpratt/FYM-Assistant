@@ -4493,11 +4493,6 @@ UP,FWDA-##,Davidson,leaving,ALS,MARAS,"St. Louis local cars, KBSR, TPW, IMRR, TZ
 UP,FWDA-##,Davidson,leaving,Dallas,,"Dallas, Dallas Intermodal, Shreveport LA, Mansfield, LA, CPKC OK/MS/AL/LA, Waskom, Tenaha, Longview, Texarkana, Port of Caddo-Bossier, Mansfield LA,  overflow Mexico Laredo/Eagle Pass UP",id:1795 id:1797 id:1846 id:1938 id:3748 id:1795 id:1797 id:1846 id:1938 id:3748 id:1153 id:1282 id:1401 id:2398 id:2395 id:2396 st:LA rr:CPKC:OK/MS/AL/LA id:2399 id:2393 id:2394 id:1044 id:2733 id:2734 id:2735 id:3154 id:1251 id:2397 id:2395 id:2396 ref:Mexico:Laredo/Eagle_Pass_UP,2973,
 UP,FWDA-##,Davidson,leaving,DGNO,,"All DGNO traffic,  CPKC Dallas",rr:CPKC@1795 rr:CPKC@1797 rr:CPKC@1846 rr:CPKC@1938 rr:CPKC@3748,2973,All DGNO traffic
 UP,FWDA-##,Davidson,leaving,Ennis,MENEN,Overflow MFWEW Ennis,ref:MFWEW:Ennis,2973,
-UP,YROG-##,Yermo,leaving,Ogden,,"CO, WY, UT, Loaded cars for Billings MT/Fairview MT/Dore ND, [From Arden only: Milpitas autos, overflow North Platte]",st:CO st:WY not:RCPE st:UT class:auto catchall,,Loaded cars for Billings MT/Fairview MT/Dore ND; [From Arden only: Milpitas
-UP,YROG-##,Yermo,leaving,Pocatello,MOGPD,MOGPD Pocatello block,ref:MOGPD:Pocatello,,
-UP,YROG-##,Yermo,leaving,Arden,,"Las Vegas, Apex, Henderson",id:1400 id:1492 id:2705 id:1402,,
-UP,YROG-##,Las Vegas Arden yard,created at,Global 2 IM,ZSCG2,,id:1595 class:im,1400,
-UP,YROG-##,Las Vegas Arden yard,created at,I-5 Corridor,MOGPD,Overflow MNPWC I-5 Corridor,ref:MNPWC:I-5_Corridor,1400,
 UP,PVOG-##,Roper,leaving,Albina,MOGPD,MOGPD Albina block,ref:MOGPD:Albina,1009,
 UP,PVOG-##,Roper,leaving,I-5 Corridor,MOGPD,"CN BC/AB/SK, CPKC BC, BNSF WA/ID/MT West of Billings",rr:CN:BC/AB/SK rr:CPKC:BC rr:BNSF:WA/ID/MT,1009,
 UP,PVOG-##,Roper,leaving,Ogden,,Misc traffic for sorting at Ogden not on any other outbound train/block from UP MIMs,,1009,Misc traffic for sorting at Ogden not on any other outbound train/block from UP MIMs
@@ -4978,6 +4973,11 @@ UP,SFNL-##,Pine Bluff,created at,Settegast,,MNLHO Settegast traffic,ref:MNLHO:Se
 UP,SFNL-##,Pine Bluff,created at,Englewood,,MNLEW Englewood traffic,ref:MNLEW:Englewood_traffic,1081|3340,
 UP,SFNL-##,Pine Bluff,created at,Lufkin,,Tenaha UP,id:2394,1081|3340,
 UP,BZFW-##,Spring,leaving,Ft Worth,,"Dallas/Ft Worth, Ennis, Mesquite, OK, KS, Kansas City, Jefferson City MO, St Joseph MO, El Paso, Amarillo, NM, CPKC MO/IL/IA, PHL, Long Beach UP, Los Angeles Dolores/ICTF, Los Angeles Paramount, SVGX, White Hills, Guadalupe, SMV, Los Angeles LATC, Los Angeles J Yard, Compton, Los Angeles Carson Lead North/South, Los Angeles Phillips 66, East Los Angeles, Los Nietos, Anaheim, LAJ, Vernon UP, City of Industry, Covina, Whittier Jct, Montclair, Pompona, Chino",id:1795 id:1797 id:1846 id:1938 id:3748 id:1023 id:1847 id:1888 id:1904 id:3248 id:3249 id:3250 id:3251 id:3252 id:3532 id:3535 id:2037 id:1845 st:OK st:KS id:1059 id:1169 id:1200 id:1214 id:1218 id:1227 id:1229 id:1301 id:1620 id:1817 id:1889 id:2011 id:1323 id:1310 id:2109 id:1779 id:1799 id:2099 id:1394 id:1443 id:1716 id:2632 id:2633 id:3126 id:3127 id:3128 id:3129 st:NM rr:CPKC:MO/IL/IA rr:PHL id:3090 id:3158 rr:SVGX id:1784 id:1035 rr:SMV id:1203 id:1190 id:3159 id:3157 id:1008 id:1121 id:1466 id:1628 id:1658 id:1700 id:2241 id:2402 id:2480 id:2490 id:2708 id:2999 id:2513 id:1588 id:1016 id:2702 rr:LAJ id:1439 id:1095 id:2587 id:2588 id:3806 id:3808,2531,Los Angeles Dolores/ICTF; Pompona
+UP,YROG-##,Yermo,leaving,Ogden,,"CO, WY, UT, Loaded cars for Billings MT/Fairview MT/Dore ND, [From Arden only: Milpitas autos, overflow North Platte]",st:CO st:WY not:RCPE st:UT class:auto catchall,,Loaded cars for Billings MT/Fairview MT/Dore ND; [From Arden only: Milpitas
+UP,YROG-##,Yermo,leaving,Pocatello,MOGPD,MOGPD Pocatello block,ref:MOGPD:Pocatello,,
+UP,YROG-##,Yermo,leaving,Arden,,"Las Vegas, Apex, Henderson",id:1400 id:1492 id:2705 id:1402,,
+UP,YROG-##,Las Vegas Arden yard,created at,Global 2 IM,ZSCG2,,id:1595 class:im,1400,
+UP,YROG-##,Las Vegas Arden yard,created at,I-5 Corridor,MOGPD,Overflow MNPWC I-5 Corridor,ref:MNPWC:I-5_Corridor,1400,
 UP,SPCP-##,South St Paul,leaving,CPRS,,"CPKC Regions 2/3/4/5/6, DMVW",region:CPKC:2 region:CPKC:3 region:CPKC:4 region:CPKC:5 region:CPKC:6 rr:DMVW,1658|3274|4018|4019,
 UP,GP60-##,Englewood,leaving,Galena Park,,Houston Galena Park,id:1878 id:3729,1372|3784,
 UP,GP60-##,Galena Park,leaving,UP,,All outbound traffic from Houston Galena Park UP,,1878|3729,

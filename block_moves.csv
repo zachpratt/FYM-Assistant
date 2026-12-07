@@ -6126,6 +6126,113 @@ NS,326-##,1298,Lynchburg,pick up,Crewe
 NS,327-##,1298,Lynchburg,set out,Linwood
 NS,327-##,1298,Lynchburg,set out,Lynchburg
 NS,327-##,1298,Lynchburg,pick up,Roanoke
+NS,10K-##,1064,Allentown,set out,Allentown
+NS,10K-##,1064,Allentown,set out,Croxton
+NS,10K-##,1064,Allentown,pick up,Oak Island
+NS,118-##,1386,Portsmouth,pick up,Linwood
+NS,118-##,1140,Greensboro Pomona Yard,set out,Selma (350)
+NS,118-##,1140,Greensboro Pomona Yard,set out,Greensboro
+NS,119-##,2946,Rock Hill,set out,Rock Hill
+NS,119-##,2946,Rock Hill,pick up,Charlotte
+NS,119-##,1274,Charlotte NS,set out,Charlotte
+NS,119-##,1274,Charlotte NS,pick up,Bellevue
+NS,119-##,1147,Linwood Spencer Yard,set out,Linwood
+NS,119-##,1147,Linwood Spencer Yard,set out,Enola
+NS,119-##,1147,Linwood Spencer Yard,pick up,Bellevue
+NS,119-##,1140,Greensboro Pomona Yard,pick up,Bellevue
+NS,119-##,1386,Portsmouth,pick up,Bellevue
+NS,11Z-##,1297,Hagerstown Vardo Yard,pick up,Roanoke
+NS,11Z-##,1178,Shenandoah,set out,Shenandoah
+NS,11Z-##,1178,Shenandoah,set out,Birmingham
+NS,11Z-##,1178,Shenandoah,pick up,Roanoke
+NS,123-##,1532,Lafayette South Yard,set out,Lafayette
+NS,123-##,3676,Frankfort NS,pick up,Chattanooga
+NS,123-##,2048,Cincinnati Gest St. Yard,pick up,Chattanooga
+NS,126-##,2904,Knoxville Sevier Yard,set out,Knoxville
+NS,126-##,2904,Knoxville Sevier Yard,set out,Kingsport
+NS,126-##,2904,Knoxville Sevier Yard,pick up,Radford
+NS,126-##,2904,Knoxville Sevier Yard,pick up,Roanoke
+NS,126-##,2904,Knoxville Sevier Yard,pick up,Greensboro
+NS,126-##,1320,Radford,set out,Radford
+NS,126-##,1320,Radford,pick up,Roanoke
+NS,127-##,1320,Radford,set out,Radford
+NS,127-##,1320,Radford,pick up,Chattanooga
+NS,127-##,2904,Knoxville Sevier Yard,set out,Knoxville
+NS,127-##,2904,Knoxville Sevier Yard,pick up,Chattanooga
+NS,127-##,2904,Knoxville Sevier Yard,pick up,Pine Bluff
+NS,12Z-##,1178,Shenandoah,set out,Shenandoah
+NS,12Z-##,1178,Shenandoah,pick up,Hagerstown
+NS,12Z-##,1178,Shenandoah,pick up,Conway
+NS,12Z-##,1297,Hagerstown Vardo Yard,set out,Hagerstown
+NS,12Z-##,1297,Hagerstown Vardo Yard,pick up,Enola
+NS,12Z-##,1297,Hagerstown Vardo Yard,pick up,Conway
+NS,130-##,3839,Picayune,set out,Picayune
+NS,130-##,1680,Meridian NS Yard,set out,Meridian
+NS,130-##,1680,Meridian NS Yard,pick up,Chattanooga
+NS,143-##,1056,Danville,set out,Birmingham
+NS,153-##,1274,Charlotte NS,pick up,Birmingham
+NS,153-##,1929,Doraville Yard,set out,Doraville
+NS,153-##,1929,Doraville Yard,pick up,Birmingham
+NS,154-##,1929,Doraville Yard,set out,Doraville
+NS,154-##,1929,Doraville Yard,set out,Pick up Linwood
+NS,154-##,1929,Doraville Yard,set out,Spartanburg
+NS,154-##,1136,Spartanburg Hayne Yard,set out,Spartanburg
+NS,154-##,1274,Charlotte NS,set out,Charlotte
+NS,15R-##,1274,Charlotte NS,pick up,Columbia
+NS,15R-##,2947,East Chester NS,set out,Lancaster
+NS,15R-##,2947,East Chester NS,set out,Chester
+NS,15T-##,1475,Reading,set out,RBMN
+NS,15T-##,1475,Reading,pick up,Birmingham
+NS,15T-##,1297,Hagerstown Vardo Yard,set out,Hagerstown
+NS,15T-##,1178,Shenandoah,pick up,Birmingham
+NS,15T-##,1173,Roanoke North Yard,pick up,Birmingham Coal
+NS,15T-##,2904,Knoxville Sevier Yard,set out,Chattanooga
+NS,15T-##,2904,Knoxville Sevier Yard,pick up,Birmingham
+NS,167-##,1026,Louisville Youngtown Yard,set out,Louisville
+NS,167-##,1026,Louisville Youngtown Yard,pick up,Chattanooga
+NS,168-##,1026,Louisville Youngtown Yard,set out,Louisville
+NS,168-##,1026,Louisville Youngtown Yard,set out,Pick Up St Louis
+NS,168-##,1026,Louisville Youngtown Yard,set out,Gateway Manifest
+NS,168-##,1364,E. St. Louis Madison Yard,set out,Gateway
+NS,16T-##,2904,Knoxville Sevier Yard,set out,Knoxville
+NS,16T-##,2904,Knoxville Sevier Yard,pick up,Shenandoah
+NS,16T-##,2904,Knoxville Sevier Yard,pick up,Allentown
+NS,16T-##,1178,Shenandoah,set out,Shenandoah
+NS,174-##,2048,Cincinnati Gest St. Yard,set out,Cincinnati
+NS,174-##,2048,Cincinnati Gest St. Yard,pick up,Elkhart
+NS,178-##,1132,Georgetown Delaplain Yard,pick up,Bellevue
+NS,178-##,1043,Chattanooga Debutts Yard,set out,Chattanooga
+NS,178-##,1043,Chattanooga Debutts Yard,pick up,Bellevue Manifest
+NS,178-##,1043,Chattanooga Debutts Yard,pick up,Auto
+NS,179-##,3526,Sharonville,set out,Middletown
+NS,179-##,1056,Danville,set out,Chattanooga
+NS,179-##,1056,Danville,pick up,Birmingham
+NS,18K-##,1535,Lafayette East Yard,pick up,Elkhart
+NS,32A-##,1475,Reading Spring St. Yard,set out,Reading
+NS,32A-##,1475,Reading Spring St. Yard,pick up,Fairless Hills Coal
+NS,334-##,1181,Detroit River Rouge Yard,set out,River Rouge
+NS,334-##,1181,Detroit River Rouge Yard,pick up,Oakwood
+NS,33A-##,1475,Reading Spring St. Yard,set out,Reading RBMN
+NS,33A-##,1475,Reading Spring St. Yard,set out,Enola
+NS,33A-##,1475,Reading Spring St. Yard,pick up,Conway
+NS,367-##,1912,Macon Brosnan Yard,set out,Macon
+NS,367-##,1912,Macon Brosnan Yard,pick up,Savannah
+NS,369-##,1912,Macon Brosnan Yard,set out,Macon
+NS,369-##,1912,Macon Brosnan Yard,pick up,Valdosta
+NS,36N-##,1887,Decatur Brush/East Yard,pick up,Fort Wayne
+NS,36N-##,1535,Lafayette East Yard,pick up,Fort Wayne
+NS,36N-##,1379,Fort Wayne East Yard,set out,Fort Wayne
+NS,378-##,1447,Columbus,set out,Columbus
+NS,378-##,1447,Columbus,pick up,Macon
+NS,134-##,1140,Greensboro Pomona Yard,set out,Greensboro
+NS,310-##,1367,Buffalo Bison Yard,set out,Buffalo BPRR
+NS,310-##,1367,Buffalo Bison Yard,set out,Buffalo
+NS,310-##,1367,Buffalo Bison Yard,pick up,Binghamton
+NS,323-##,1057,Jacksonville Simpson Yard,set out,Jacksonville
+NS,323-##,1057,Jacksonville Simpson Yard,pick up,FEC
+NS,36A-##,1564,Enola Yard,set out,Hagerstown
+NS,36A-##,1564,Enola Yard,set out,Baltimore
+NS,36A-##,1564,Enola Yard,pick up,Edgemoor
 NS,394-##,1912,Macon Brosnan Yard,pick up,Brunswick
 NS,394-##,1912,Macon Brosnan Yard,pick up,Rosser
 NS,11N-##,1064,Allentown,pick up,Conway Auto
@@ -6290,6 +6397,8 @@ NS,A68-##,3839,Picayune,create,UP
 NS,C35-##,3954,McKees Rocks,set out,POHC
 NS,C35-##,3954,McKees Rocks,pick up,Conway
 NS,C35-##,2220,Port Perry,set out,URR
+NS,H79-##,3498,King of Prussia Abrams Yard,pick up,Enola
+NS,H79-##,3498,King of Prussia Abrams Yard,pick up,Conway
 NS,BH14-##,1515,Chicago Commercial Ave Yard,set out,SCIH
 NS,BH14-##,1515,Chicago Commercial Ave Yard,set out,Commercial Ave
 NS,BH19-##,1279,Chicago Hegewisch,set out,Hegewisch
@@ -8062,6 +8171,10 @@ NS,148-##,1887,Decatur NS Yard,set out,Lafayette Empties
 NS,148-##,1887,Decatur NS Yard,set out,Pick Up Bellevue
 NS,148-##,1535,Lafayette East Yard,pick up,Bellevue
 NS,19M-##,1298,Lynchburg,pick up,Portsmouth
+NS,11E-##,1173,Roanoke,set out,Roanoke
+NS,11E-##,1173,Roanoke,pick up,Portsmouth
+NS,11E-##,1386,Portsmouth,set out,Bellevue
+NS,11E-##,1386,Portsmouth,set out,Portsmouth
 SHORTLINE,772-##,1996,Spencer,set out,Medina
 SHORTLINE,237-##,1996,Spencer,pick up,CSX
 SHORTLINE,261-##,3373,Canton Gambrinus Yard,set out,Canton
@@ -9253,11 +9366,6 @@ UP,ENEN%-##,1846,Dallas Miller Yard,set out,manifest
 UP,ENEN%-##,1846,Dallas Miller Yard,set out,pick up Ennis
 UP,FWDA-##,1918,Arlington Garrett Yard,set out,Arlington
 UP,FWDA-##,1918,Arlington Garrett Yard,set out,ALS
-UP,YROG-##,1400,Las Vegas Arden Yard,set out,Arden
-UP,YROG-##,1400,Las Vegas Arden Yard,create,Global 2 IM
-UP,YROG-##,1400,Las Vegas Arden Yard,create,I-5 Corridor
-UP,YROG-##,3786,Milford,pick up,manifest
-UP,YROG-##,1325,Salt Lake City Centennial Park,set out,Global 2 IM
 UP,DARE%-##,1044,Longview UP,set out,Longview
 UP,DARE%-##,1044,Longview UP,pick up,Reisor
 UP,DARE%-##,1044,Longview UP,pick up,Livonia
@@ -9597,6 +9705,11 @@ UP,NPPD-##,1895,Hinkle,pick up,Lake Yard
 UP,NPPD-##,1895,Hinkle,add,Tacoma IM
 UP,SFNL-##,1081,Pine Bluff UP,set out,Marion
 UP,BZFW-##,3545,Brazos Yard,pick up,Ft Worth
+UP,YROG-##,1400,Las Vegas Arden Yard,set out,Arden
+UP,YROG-##,1400,Las Vegas Arden Yard,create,Global 2 IM
+UP,YROG-##,1400,Las Vegas Arden Yard,create,I-5 Corridor
+UP,YROG-##,3786,Milford,pick up,manifest
+UP,YROG-##,1325,Salt Lake City Centennial Park,set out,Global 2 IM
 UP,FW82-##,1847,Ft. Worth Tower 55,set out,FWWR
 UP,FW82-##,1847,Ft. Worth Tower 55,pick up,Ft Worth
 UP,LB91-##,1103,Los Angeles Harbor,pick up,UP
