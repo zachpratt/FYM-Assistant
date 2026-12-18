@@ -5391,6 +5391,21 @@ NS,278-##,3526,Sharonville,pick up,Suffolk APM
 NS,278-##,3526,Sharonville,pick up,Norfolk International IM
 NS,278-##,1525,Crewe,set out,Suffolk APM IM
 NS,278-##,2255,Petersburg Poe Auto Terminal,set out,Poe Auto
+NS,260-##,1346,Bethlehem,set out,Behtlehem IM
+NS,260-##,1346,Bethlehem,set out,Pick Up Chicago 47th
+NS,260-##,1346,Bethlehem,set out,UP LATC
+NS,260-##,1346,Bethlehem,set out,Lathrop
+NS,260-##,1346,Bethlehem,set out,Los Angeles BNSF
+NS,260-##,1346,Bethlehem,set out,Harrisburg IM
+NS,257-##,1436,Pittsburgh Pitcairn Intermodal Terminal,set out,Pittsburgh IM
+NS,257-##,1454,Toledo Airline/Detroit Yard,set out,Toledo IM
+NS,257-##,1454,Toledo Airline/Detroit Yard,pick up,Colehour
+NS,257-##,1454,Toledo Airline/Detroit Yard,pick up,Los Angeles BNSF
+NS,257-##,3001,Hammond Colehour Yard,set out,Colehour
+NS,257-##,3001,Hammond Colehour Yard,set out,Los Angeles BNSF IM
+NS,257-##,3001,Hammond Colehour Yard,pick up,LATC UP
+NS,257-##,3001,Hammond Colehour Yard,pick up,UP Global 2
+NS,257-##,3001,Hammond Colehour Yard,pick up,and Lathrop IM
 NS,332-##,1882,Toledo Evans Yard,set out,Toledo Evans Yard
 NS,350-##,1137,East Durham NS,set out,Durham
 NS,350-##,1137,East Durham NS,pick up,Selma
@@ -7197,6 +7212,10 @@ NS,25A-##,1140,Greensboro Pomona Yard,set out,Greensboro an Charlotte IM
 NS,25A-##,1140,Greensboro Pomona Yard,pick up,Atlanta IM
 NS,25A-##,1385,Rutherford Yard,pick up,Atlanta
 NS,25A-##,1385,Rutherford Yard,pick up,Jacksonville IM
+NS,23G-##,1476,Harrisburg,set out,IM Except Chicago 47th St
+NS,23G-##,1476,Harrisburg,set out,Pick Up Chicago 47th St. IM
+NS,23G-##,1476,Harrisburg,set out,IM Except Chicago 47th St
+NS,23G-##,1476,Harrisburg,set out,Pick Up Chicago 47th St. IM
 NS,32N-##,1887,Decatur NS Yard,set out,Bellevue
 NS,32N-##,1887,Decatur NS Yard,pick up,Conway
 NS,32N-##,1535,Lafayette East Yard,pick up,Conway
@@ -9565,6 +9584,7 @@ UP,LDDI-##,1846,Dallas Miller Yard,set out,Reisor
 UP,RVEP-##,1010,Mojave,set out,Yermo
 UP,RVEP-##,1799,El Paso Alfalfa Yard,set out,but Ft Worth
 UP,RVEP-##,1799,El Paso Alfalfa Yard,pick up,Ft Worth
+UP,NPNY-##,1917,Rolla,set out,Rolla Autos
 UP,NPNY-##,1874,Cheyenne,set out,Cheyenne
 UP,NPNY-##,1874,Cheyenne,pick up,Pueblo
 UP,NPNY-##,1874,Cheyenne,add,CY North Yard

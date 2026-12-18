@@ -3003,8 +3003,6 @@ UP,BZ12-##,Hearne,leaving,KCSM,,Mexico Laredo Interchange UP,id:2482,2033,
 UP,WG55-##,Poplar Bluff,leaving,North Little Rock,,All outbound manifest traffic,,1728,
 UP,SH64-##,Reisor,leaving,Port of Caddo-Bossier,,Port of Caddo-Bossier grouped by destination siding,,2398,Port of Caddo-Bossier grouped by destination siding
 UP,SH64-##,Reisor,leaving,Mansfield Paper Mill,,Mansfield Paper Mill UP/CPKC grouped by destination siding,,2398,Mansfield Paper Mill UP/CPKC grouped by destination siding
-UP,OY30%-##,West Colton,leaving,Mojave,,"Mojave, Creal, Trona",id:1010 id:2491 id:2492,1255,
-UP,OY30%-##,West Colton,leaving,Yermo,,All outbound manifest,,1255,
 UP,SB54-##,Villa Grove,leaving,KBSR,,All traffic for KBSR,,2811,
 UP,SB54-##,Iroquois,leaving,UP,,All traffic for UP from KBSR,,3653,
 UP,PD01-##,Adams St Yard,leaving,Bartonville,,"TPW, KJRY, Mapleton UP",rr:TPW rr:KJRY id:3665,3662,
@@ -3905,7 +3903,6 @@ UP,NOLI-##,Avondale,leaving,Houston IM,MLIHO,"Settegast, Houston Barbour's Cut",
 UP,NOLI-##,Avondale,leaving,"LA Basin IM, grouped by destination",MLIEW,"Dolores ICTF, TRAPAC [TriPac], West Basin, Terminal Island TICTF, Long Beach Pier T, Pier 400, Global South, Long Beach ITS, Long Beach Pacific Container Terminal, Long Beach Terminal A",id:1001 id:3104 id:3102 id:3103 id:1149 id:3101 id:1152 id:1163 id:3099 id:2515 id:3094 id:2514 id:3093 id:2517 id:3091,3533,Terminal Island TICTF
 UP,NOLI-##,Avondale,leaving,Ft Worth,,"Dallas, Arlington, Ft Worth, FWWR, Denison, Ennis, Mesquite, El Paso, NM, OK, Brazos, Easterly, Hearne, Benchley, Bryan, KRR",id:1795 id:1797 id:1846 id:1938 id:3748 id:1110 id:1918 id:1023 id:1847 id:1888 id:1904 id:3248 id:3249 id:3250 id:3251 id:3252 id:3532 id:3535 rr:FWWR id:1232 id:2037 id:1845 id:1779 id:1799 id:2099 st:NM st:OK id:3545 id:2555 id:2033 id:2553 id:2554 rr:KRR,3533,
 UP,NOLI-##,Avondale,leaving,Houston,,Overflow MNOEW Englewood,ref:MNOEW:Englewood,3533,
-UP,WCYR-##,West Colton,leaving,Yermo,,"Mojave, Trona, Creal, NV, UT, ID, CO",id:1010 id:2492 id:2491 st:NV st:UT st:ID st:CO,1255,
 UP,CICI%-##,City of Industry,leaving,West Colton,,"RCPE, Athol ID, Sparks NV, North Reno Industrial Lead NV, Fernley NV, All outbound manifest not covered by other trains",rr:RCPE id:3644 id:1141 id:2338 id:2213 id:1131 id:2337,1095,
 UP,BOBO%-##,Boone,leaving,Marshalltown,,"Marshalltown, Eddyville, Tama, Cedar Rapids, CIC, NS Regions A1/A2/A3/B1/C1/D1/D2, CPKC Region 1, CN Eastern US/Canada, all CSX interchange",id:1287 id:1708 id:3311 id:1134 id:1753 rr:CIC region:NS:A1 region:NS:A2 region:NS:A3 region:NS:B1 region:NS:C1 region:NS:D1 region:NS:D2 region:CPKC:1,2839|2840,CN Eastern US/Canada; all CSX interchange
 UP,BOBO%-##,Boone,leaving,Des Moines,,Overflow MCBDM Des Moines,ref:MCBDM:Des_Moines,2839|2840,
@@ -4783,6 +4780,7 @@ UP,RVEP-##,Roseville,leaving,Yermo,,Overflow MRVWC Yermo,ref:MRVWC:Yermo,3503,
 UP,NPNY-##,North Platte,leaving,North Yard,,"CO, Potash UT, DRIR",st:CO id:2782 rr:DRIR,1683,
 UP,NPNY-##,North Platte,leaving,Pueblo,MNYPU,"Pueblo UP/BNSF, Rio Grande Cement Spur UP/BNSF, Parkdale, Walsenburg UP/BNSF",id:3323 id:3324 id:3328 id:3329 id:3330 id:3331 id:3327 id:3332 id:3333,1683,
 UP,NPNY-##,North Platte,leaving,Cheyenne,,"Cheyenne UP/BNSF, SRRR, Carr CO, BNSF WY, BNSF MT, Dore, ND",id:1874 id:2844 rr:SRRR id:1633 rr:BNSF:WY rr:BNSF:MT id:2230 st:ND,1683,
+UP,NPNY-##,North Platte,leaving,Rolla Autos,,Loaded autoracks for Rolla,id:1917 class:auto,1683,
 UP,NPNY-##,Cheyenne,added at,CY North Yard,,"WY, CO, OR, ID, WA, Potash UT",st:WY not:RCPE st:CO st:OR st:ID st:WA id:2782,1874|2844,
 UP,NPNY-##,Cheyenne,added at,BNSF,,UP-handled cars for BNSF CO,,1874|2844,UP-handled cars for BNSF CO
 UP,ITPS-##,Itasca,leaving,South St Paul,,"MN, IA, NM, AZ, KS, MO, ND, SD, Eastern MT, NE, TX, CPKC Regions 1/2/3/4/5/6 except no Duluth/Superior, Eagle Pass, Mexico Eagle Pass UP",st:MN st:IA st:NM st:AZ st:KS st:MO st:ND st:SD st:NE st:TX id:1608 id:2447,2475,Eastern MT; CPKC Regions 1/2/3/4/5/6 except no Duluth/Superior
@@ -5234,6 +5232,7 @@ UP,LTG2%-##,"Lathrop, grouped by destination in each block",leaving,Global 2,,,i
 UP,LTG2%-##,"Lathrop, grouped by destination in each block",leaving,CSX Northeast,,Expedited ILTG2 CSX Northeast traffic,,,Expedited ILTG2 CSX Northeast traffic
 UP,LTG2%-##,"Lathrop, grouped by destination in each block",leaving,NS Northeast,,Expedited ILTG2 NS Northeast traffic,,,Expedited ILTG2 NS Northeast traffic
 UP,LAAI-##,"East LA, grouped by destination",leaving,Austell GA,,,id:1244,,
+UP,LAAI-##,"East LA, grouped by destination",leaving,Atlanta Inman,,,id:1082,,
 UP,LAAI-##,"East LA, grouped by destination",leaving,Savannah Garden City,,,id:1919 id:3363 id:3364,,
 UP,LAAI-##,"East LA, grouped by destination",leaving,Jacksonville Simpson,,,id:1057,,
 UP,LAAI-##,"East LA, grouped by destination",leaving,Miami FEC,,,id:1077,,
